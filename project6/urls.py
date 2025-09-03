@@ -18,9 +18,11 @@ from django.contrib import admin
 from django.urls import path
 from app.views import *
 from app1.views import *
+from app2.views import *
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('shuaib/',shuaib,name='shuaib'),
     path('test1/',test1,name='test1'),
+     path('test2/',test2,name='test2'),
 ]
